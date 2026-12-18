@@ -1,0 +1,48 @@
+control cash=9999999 round=1 price=920 geometry=True 11,49 ms
+control cash=9999999 round=1 price=920 geometry=True 10,84 ms
+control cash=9999999 round=1 price=920 geometry=True 10,92 ms
+control cash=9999999 round=1 price=920 geometry=True 10,61 ms
+control cash=9999999 round=1 price=920 geometry=True 10,86 ms
+control cash=9999999 round=1 price=920 geometry=True 10,84 ms
+control cash=9999999 round=1 price=920 geometry=True 11,02 ms
+control cash=9999999 round=1 price=920 geometry=True 10,73 ms
+control cash=9999999 round=1 price=920 geometry=True 11,15 ms
+control cash=9999999 round=1 price=920 geometry=True 11,21 ms
+control cash=9999999 round=1 price=920 geometry=True 10,88 ms
+control cash=9999999 round=1 price=920 geometry=True 10,59 ms
+control cash=9999999 round=1 price=920 geometry=True 11,31 ms
+control cash=9999999 round=1 price=920 geometry=True 20,53 ms
+control cash=9999999 round=1 price=920 geometry=True 11,07 ms
+control cash=9999999 round=1 price=920 geometry=True 10,49 ms
+control cash=9999999 round=1 price=920 geometry=True 12,03 ms
+control cash=9999999 round=1 price=920 geometry=True 10,55 ms
+control cash=9999999 round=1 price=920 geometry=True 10,46 ms
+control cash=9999999 round=1 price=920 geometry=True 10,62 ms
+control cash=9999999 round=1 price=920 geometry=True 10,58 ms
+control cash=9999999 round=1 price=920 geometry=True 10,63 ms
+control cash=9999999 round=1 price=920 geometry=True 10,49 ms
+control cash=9999999 round=1 price=920 geometry=True 10,78 ms
+control cash=9999999 round=1 price=920 geometry=True 10,64 ms
+control cash=9999999 round=1 price=920 geometry=True 10,41 ms
+control cash=9999999 round=1 price=920 geometry=True 10,89 ms
+control cash=9999999 round=1 price=920 geometry=True 10,74 ms
+control cash=9999999 round=1 price=920 geometry=True 20,06 ms
+control cash=9999999 round=1 price=920 geometry=True 7,19 ms
+control cash=9999999 round=1 price=920 geometry=True 5,62 ms
+cash-hidden rejected Number covered. Clear the display and try again. 0,18 ms
+cash-hidden two frames Uncertain value= reason=Money needs review. Number covered. Clear the display and try again.
+cash-last rejected Number covered. Clear the display and try again. 0,34 ms
+cash-last two frames Uncertain value= reason=Money needs review. Number covered. Clear the display and try again.
+cash-first rejected Number covered. Clear the display and try again. 0,42 ms
+cash-first two frames Uncertain value= reason=Money needs review. Number covered. Clear the display and try again.
+round-hidden rejected Number covered. Clear the display and try again. 1,60 ms
+round-hidden two frames Uncertain value= reason=Round needs review. Number covered. Clear the display and try again.
+shop-digit cash=9999999 round=1 price= geometry=True 10,08 ms
+shop-digit two frames Uncertain value= reason=Price / example needs review. Shop price unreadable. Check the selected item.
+shop-hidden rejected No supported game frame found. Use a full, unobstructed screenshot or manual calibration. 2,27 ms
+blank rejected No supported game frame found. Use a full, unobstructed screenshot or manual calibration. 1,06 ms
+scale-840 rejected No supported game frame found. Use a full, unobstructed screenshot or manual calibration. 0,34 ms
+scale-1260 cash=9999999 round=1 price= geometry=True 7,70 ms
+scale-1344 cash=9999999 round=1 price= geometry=True 6,71 ms
+scale-1680 cash=9999999 round=1 price=920 geometry=True 5,32 ms
+scale-2016 cash=9999999 round=1 price=920 geometry=True 5,71 ms

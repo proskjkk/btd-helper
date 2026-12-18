@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+    <AssemblyName>BTD6 Helper</AssemblyName>
+    <RootNamespace>Helper</RootNamespace>
+    <ApplicationIcon>Helper.ico</ApplicationIcon>
+    <ApplicationManifest>helper.manifest</ApplicationManifest>
+    <Version>0.9.5</Version>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup><EmbeddedResource Include="digits.json" LogicalName="GameDigits"/></ItemGroup></Project>
+

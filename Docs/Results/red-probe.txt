@@ -1,0 +1,45 @@
+control cash=9999999 round=1 price=920 layout=True 11,26 ms
+control cash=9999999 round=1 price=920 layout=True 10,81 ms
+control cash=9999999 round=1 price=920 layout=True 10,93 ms
+control cash=9999999 round=1 price=920 layout=True 11,38 ms
+control cash=9999999 round=1 price=920 layout=True 14,90 ms
+control cash=9999999 round=1 price=920 layout=True 11,27 ms
+control cash=9999999 round=1 price=920 layout=True 10,95 ms
+control cash=9999999 round=1 price=920 layout=True 10,79 ms
+control cash=9999999 round=1 price=920 layout=True 11,39 ms
+control cash=9999999 round=1 price=920 layout=True 12,01 ms
+control cash=9999999 round=1 price=920 layout=True 10,30 ms
+control cash=9999999 round=1 price=920 layout=True 10,27 ms
+control cash=9999999 round=1 price=920 layout=True 10,27 ms
+control cash=9999999 round=1 price=920 layout=True 17,77 ms
+control cash=9999999 round=1 price=920 layout=True 8,08 ms
+control cash=9999999 round=1 price=920 layout=True 6,97 ms
+control cash=9999999 round=1 price=920 layout=True 11,60 ms
+control cash=9999999 round=1 price=920 layout=True 5,55 ms
+control cash=9999999 round=1 price=920 layout=True 6,43 ms
+control cash=9999999 round=1 price=920 layout=True 6,38 ms
+control cash=9999999 round=1 price=920 layout=True 5,40 ms
+control cash=9999999 round=1 price=920 layout=True 6,27 ms
+control cash=9999999 round=1 price=920 layout=True 8,40 ms
+control cash=9999999 round=1 price=920 layout=True 10,97 ms
+control cash=9999999 round=1 price=920 layout=True 6,87 ms
+control cash=9999999 round=1 price=920 layout=True 4,70 ms
+control cash=9999999 round=1 price=920 layout=True 4,81 ms
+control cash=9999999 round=1 price=920 layout=True 4,79 ms
+control cash=9999999 round=1 price=920 layout=True 5,86 ms
+control cash=9999999 round=1 price=920 layout=True 6,16 ms
+control cash=9999999 round=1 price=920 layout=True 4,88 ms
+cash-hidden rejected Cash position changed. Use manual calibration. 0,17 ms
+cash-last cash=999999 round=1 price=920 layout=True 5,61 ms
+cash-last two frames Valid value=999999 reason=Money agrees.
+cash-first rejected Ambiguous digit spacing. 0,97 ms
+round-hidden rejected Round display moved. Use manual calibration. 1,59 ms
+shop-digit cash=9999999 round=1 price=92 layout=True 10,84 ms
+shop-digit two frames Valid value=92 reason=Price / example agrees.
+shop-hidden rejected No supported game frame found. Use a full, unobstructed screenshot or manual calibration. 2,51 ms
+blank rejected No supported game frame found. Use a full, unobstructed screenshot or manual calibration. 1,53 ms
+scale-840 rejected No supported game frame found. Use a full, unobstructed screenshot or manual calibration. 0,33 ms
+scale-1260 cash=9999999 round=1 price= layout=True 9,76 ms
+scale-1344 cash=9999999 round=1 price= layout=True 8,76 ms
+scale-1680 cash=9999999 round=1 price=920 layout=True 6,44 ms
+scale-2016 cash=9999999 round=1 price=920 layout=True 5,80 ms

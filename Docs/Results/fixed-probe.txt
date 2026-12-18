@@ -1,0 +1,45 @@
+control cash=9999999 round=1 price=920 layout=True 14,30 ms
+control cash=9999999 round=1 price=920 layout=True 11,05 ms
+control cash=9999999 round=1 price=920 layout=True 10,62 ms
+control cash=9999999 round=1 price=920 layout=True 11,23 ms
+control cash=9999999 round=1 price=920 layout=True 14,73 ms
+control cash=9999999 round=1 price=920 layout=True 11,42 ms
+control cash=9999999 round=1 price=920 layout=True 10,90 ms
+control cash=9999999 round=1 price=920 layout=True 10,89 ms
+control cash=9999999 round=1 price=920 layout=True 10,78 ms
+control cash=9999999 round=1 price=920 layout=True 11,20 ms
+control cash=9999999 round=1 price=920 layout=True 11,86 ms
+control cash=9999999 round=1 price=920 layout=True 13,80 ms
+control cash=9999999 round=1 price=920 layout=True 11,87 ms
+control cash=9999999 round=1 price=920 layout=True 20,00 ms
+control cash=9999999 round=1 price=920 layout=True 7,61 ms
+control cash=9999999 round=1 price=920 layout=True 5,69 ms
+control cash=9999999 round=1 price=920 layout=True 12,41 ms
+control cash=9999999 round=1 price=920 layout=True 5,92 ms
+control cash=9999999 round=1 price=920 layout=True 6,87 ms
+control cash=9999999 round=1 price=920 layout=True 5,32 ms
+control cash=9999999 round=1 price=920 layout=True 5,08 ms
+control cash=9999999 round=1 price=920 layout=True 5,15 ms
+control cash=9999999 round=1 price=920 layout=True 5,93 ms
+control cash=9999999 round=1 price=920 layout=True 5,13 ms
+control cash=9999999 round=1 price=920 layout=True 5,44 ms
+control cash=9999999 round=1 price=920 layout=True 7,31 ms
+control cash=9999999 round=1 price=920 layout=True 5,27 ms
+control cash=9999999 round=1 price=920 layout=True 5,02 ms
+control cash=9999999 round=1 price=920 layout=True 4,99 ms
+control cash=9999999 round=1 price=920 layout=True 4,91 ms
+control cash=9999999 round=1 price=920 layout=True 6,16 ms
+cash-hidden rejected Number covered. Clear the display and try again. 0,22 ms
+cash-last rejected Number covered. Clear the display and try again. 0,29 ms
+cash-last two frames Uncertain value= reason=Money needs review. Number covered. Clear the display and try again.
+cash-first rejected Number covered. Clear the display and try again. 0,30 ms
+round-hidden rejected Number covered. Clear the display and try again. 0,84 ms
+shop-digit cash=9999999 round=1 price= layout=True 5,80 ms
+shop-digit two frames Uncertain value= reason=Price / example needs review. Uncertain shop price.
+shop-hidden rejected No supported game frame found. Use a full, unobstructed screenshot or manual calibration. 1,38 ms
+blank rejected No supported game frame found. Use a full, unobstructed screenshot or manual calibration. 0,88 ms
+scale-840 rejected No supported game frame found. Use a full, unobstructed screenshot or manual calibration. 0,48 ms
+scale-1260 cash=9999999 round=1 price= layout=True 7,30 ms
+scale-1344 cash=9999999 round=1 price= layout=True 6,25 ms
+scale-1680 cash=9999999 round=1 price=920 layout=True 5,01 ms
+scale-2016 cash=9999999 round=1 price=920 layout=True 5,97 ms

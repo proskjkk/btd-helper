@@ -1,0 +1,145 @@
+BTD6 Helper · .NET 10.0.16
+PASS Rendered Editor 1014x751
+PASS Rendered EditorSmall 854x586
+PASS No image shows only the screenshot picker and hint
+PASS Rendered WithImage 1014x751
+PASS Loaded screenshot supports placement markers
+PASS Rendered WithoutImage 1014x751
+PASS Switching back leaves no previous screenshot, zoom bar or markers
+PASS Rendered Recorder 1014x751
+PASS Rendered RecorderSmall 854x586
+PASS Rendered Player 1014x751
+PASS Rendered PlayerSmall 854x586
+PASS Rendered Assist 1014x751
+PASS Rendered AssistSmall 854x586
+PASS Rendered Settings 1014x751
+PASS Rendered SettingsSmall 854x586
+PASS Rendered Settings1 1014x751
+PASS Rendered GameSmall 854x586
+PASS Rendered Settings2 1014x751
+PASS Rendered Minimal 316x187
+PASS Rendered Compact 316x331
+PASS Rendered Light 1014x751
+PASS Wait for funds
+PASS Purchase at exact price
+PASS Reserve money
+PASS Reject wrong target
+PASS Reject failed purchase
+PASS Reject unknown price
+PASS Sequential waits
+PASS Flexible honors placement
+PASS Flexible priority
+PASS Mixed group barrier
+PASS Reject forward dependency
+PASS Reject duplicate monkey ID
+PASS Reject unreviewed action
+PASS Strategy JSON round trip
+PASS Reject unknown imported property
+PASS Synthetic money, round and price
+PASS Stable state and readings
+PASS Reject blank second frame
+PASS Reject defeat
+PASS Reject ambiguous glyph
+PASS Reject changed aspect
+PASS Relative map round trip
+PASS Portable PNG round trip
+PASS Scripted screen adapter verifies Place monkey
+PASS Scripted screen adapter verifies Upgrade monkey
+PASS Scripted screen adapter verifies Sell monkey
+PASS Scripted screen adapter verifies Change targeting
+PASS Scripted screen adapter verifies Activate ability
+PASS Scripted screen adapter verifies Place hero
+PASS Scripted screen adapter verifies Change game speed
+PASS Stop during verification sends no second input
+PASS Reject stale placement calibration
+PASS Reject power without activation key
+PASS Power path sends no shop clicks
+PASS Reject unverified power inventory change
+PASS No blind power retry on failure
+PASS Visible movement then click on fake device
+PASS Pause on focus loss
+PASS Interrupt on pointer takeover
+PASS No click after interruption
+PASS Emergency cancellation
+PASS Input transactions cannot overlap
+PASS Power threshold and usage cap
+PASS Ability schedule
+PASS Simulated Place monkey
+PASS Simulated Upgrade monkey
+PASS Simulated Change targeting
+PASS Simulated Activate ability
+PASS Simulated Sell monkey
+PASS Simulated Place hero
+PASS Simulated Change game speed
+PASS Simulation effects
+PASS Start simulation
+PASS Pause stops worker
+PASS Stop clears queue
+PASS End-to-end demo playback
+PASS Independent simulated Assist
+PASS Emergency stop clears all features
+PASS Short balance diagnostic
+PASS Cash movement classified separately
+PASS Changing cash cannot authorize spend
+PASS Price change blocked
+PASS Stock change blocked
+PASS Missing reading
+PASS Identical invalid observations rejected
+PASS Identical zero rounds rejected
+PASS Round transition blocked
+PASS Stale frame blocks
+PASS Duplicate capture identity blocked
+PASS Flexible skips gated head without reading its price
+PASS Unknown price never treated as free
+PASS Stable priority ties
+PASS Uninspected is not eligible
+PASS Invalid candidate blocks input
+PASS Empty queue requires no inspection
+PASS Reject upgrade after sale
+PASS Replacement waits for canceled worker
+PASS Rapid replacements suppress stale work
+PASS Stop during movement releases gate before click
+PASS Queue completion can leave round control running
+PASS Mock round control checks between-round state
+PASS Game auto-start sends no round input
+PASS Unverified action locks resume
+PASS Start cannot bypass review
+PASS Explicit stop clears review
+PASS Player purchase takes precedence over Assist on same simulation cycle
+PASS Emergency stop releases combined session
+PASS Emergency stop also cancels recording
+PASS Open legacy profile without changing disk
+PASS Versioned save backs up exact legacy data
+PASS Reject invalid bounds before writing
+PASS Failed save leaves prior profile
+PASS Reject shortcut scripts
+PASS Missing state does not imply readiness
+PASS Disabled Assist needs no evidence
+PASS Map change invalidates target
+PASS Changed play area clears dependent evidence
+PASS Simulation independent of game setup
+PASS Invalid setup cannot reset preferences or hide strategies
+PASS Corrupt strategy library cannot be overwritten
+PASS No live start without setup
+PASS Rendered PlayerSetup 1014x751
+PASS Rendered AssistSetup 1014x751
+PASS Rendered GameLight 1014x751
+PASS Rendered GameSystem 1014x751
+PASS Empty screen check cannot confirm setup
+PASS Automatic visual transition
+PASS Ignore unchanged frame
+PASS Flag unidentified spending
+PASS Manual capture requires review
+PASS Paused recorder ignores hotkeys
+PASS Reorder recording
+PASS Remove recorded intent
+PASS Native window startup without game, hotkeys or input
+PASS Clean populated initial editor
+PASS Duplicate placement allocates unique ID
+PASS Editor moves action
+PASS Editor deletes action
+PASS Create and select strategy
+PASS Rename strategy
+PASS Atomic settings replacement in test directory
+PASS Calibration JSON round trip
+ALL PASSED
