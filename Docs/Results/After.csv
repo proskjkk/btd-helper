@@ -1,5 +1,0 @@
-mode,seconds,cycles,cpu_percent_machine,start_mib,end_mib,allocated_mib_second,median_ms,p95_ms,cores
-Idle,7.503,30,0.351,160.23,161.60,0.02,0.00,0.00,16
-Inspect,7.510,30,0.741,161.66,143.98,1.00,8.96,30.64,16
-InspectAssist,7.503,30,0.377,143.98,148.80,1.00,8.27,14.00,16
-Sustained,30.009,300,0.573,148.80,149.44,2.50,7.71,9.10,16
